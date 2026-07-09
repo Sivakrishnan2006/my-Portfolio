@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sivakrishnan S | Portfolio - Computer Science Engineer</title>
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Professional portfolio of Sivakrishnan S, a Computer Science & Engineering student specializing in AI, Python, Full-Stack Web Development, and Data Analysis.">
+    <meta name="keywords" content="Sivakrishnan S, Portfolio, Computer Science Engineer, AI, Python, Web Developer, Salem, Tamil Nadu">
+    <meta name="author" content="Sivakrishnan S">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Interactive Gold Particles -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="navbar" id="myNavbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">SK</a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="mailto:sivakrishnan954@gmail.com" class="btn btn-outline btn-sm">Hire Me</a>
+                <button class="mobile-nav-toggle" id="mobileToggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-glow"></div>
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <span class="hero-badge">Welcome to my space</span>
+                        <h1 class="hero-title">
+                            Hi, I'm <span class="gold-text">Sivakrishnan S</span>
+                        </h1>
+                        <h2 class="hero-subtitle">
+                            Pursuing <span class="typing-text gold-glow"></span>
+                        </h2>
+                        <p class="hero-description">
+                            Detail-oriented Computer Science and Engineering student with hands-on experience in Java, Python, and full-stack AI integrations. Passionate about logic building, data analysis, and developing intelligent software systems.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary">View My Work</a>
+                            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                        </div>
+                    </div>
+                    <div class="hero-image-wrapper scroll-reveal">
+                        <div class="hero-image-frame soft-3d">
+                            <img src="assets/hero_image.jpeg" alt="Sivakrishnan S" class="hero-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#about">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="scroll-text">Scroll Down</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Biography</span>
+                    <h2 class="section-title">About <span class="gold-text">Me</span></h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-img-container">
+                        <div class="about-img-frame soft-3d">
+                            <img src="assets/hero_image.jpeg" alt="Sivakrishnan S Profile" class="about-img" id="profile-img">
+                            <div class="frame-border"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-info">
+                        <h3 class="about-quote">"Building intelligent systems to bridge logic and real-world efficiency."</h3>
+                        <p class="about-text">
+                            I am currently pursuing my <strong>B.E. in Computer Science and Engineering</strong> at K S Rangasamy College of Technology. Possessing a strong foundation in programming, software engineering principles, and data analysis, I thrive on solving complex coding challenges and translating ideas into clean, functional code.
+                        </p>
+                        <p class="about-text">
+                            With structured learning and practical project builds, I've developed AI-assisted applications, full-stack medical analysis portals, and detailed visual dashboards. I'm eager to bring my analytical perspective and tech skills into dynamic software development roles.
+                        </p>
+                        
+                        <div class="personal-details">
+                            <div class="detail-item">
+                                <span class="detail-label"><i class="fa-solid fa-location-dot gold-text"></i> Location</span>
+                                <span class="detail-val">Salem, Tamil Nadu, India</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label"><i class="fa-solid fa-envelope gold-text"></i> Email</span>
+                                <span class="detail-val"><a href="mailto:sivakrishnan954@gmail.com">sivakrishnan954@gmail.com</a></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label"><i class="fa-solid fa-phone gold-text"></i> Phone</span>
+                                <span class="detail-val"><a href="tel:+917845415531">+91 7845415531</a></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label"><i class="fa-solid fa-graduation-cap gold-text"></i> CGPA</span>
+                                <span class="detail-val">8.29 / 10</span>
+                            </div>
+                        </div>
+
+                        <div class="about-socials">
+                            <a href="https://github.com/Sivakrishnan2006" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/sivakrish" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education timeline -->
+                <div class="education-timeline-wrapper">
+                    <h3 class="timeline-heading">Educational Journey</h3>
+                    <div class="timeline">
+                        <div class="timeline-item left">
+                            <div class="timeline-badge"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div class="timeline-panel">
+                                <span class="timeline-date">2023 - 2027</span>
+                                <h4 class="timeline-title">B.E. Computer Science & Engineering</h4>
+                                <p class="timeline-subtitle">K S Rangasamy College of Technology</p>
+                                <div class="timeline-body">
+                                    <p>Acquiring knowledge in core engineering practices, data structures, algorithms, databases, and AI models. Currently maintaining an <strong>8.29 CGPA</strong>.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item right">
+                            <div class="timeline-badge"><i class="fa-solid fa-school"></i></div>
+                            <div class="timeline-panel">
+                                <span class="timeline-date">2023</span>
+                                <h4 class="timeline-title">Higher Secondary School Certificate (HSC)</h4>
+                                <p class="timeline-subtitle">Mahendra Matric Higher Secondary School</p>
+                                <div class="timeline-body">
+                                    <p>Completed higher secondary education with major focus on mathematics, physics, chemistry, and computer science. Graduated with <strong>81.6%</strong>.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item left">
+                            <div class="timeline-badge"><i class="fa-solid fa-award"></i></div>
+                            <div class="timeline-panel">
+                                <span class="timeline-date">2021</span>
+                                <h4 class="timeline-title">Secondary School Leaving Certificate (SSLC)</h4>
+                                <p class="timeline-subtitle">Mahendra Matric Higher Secondary School</p>
+                                <div class="timeline-body">
+                                    <p>Achieved a perfect score of <strong>100%</strong> in matriculation board exams, building strong analytical foundations.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Abilities</span>
+                    <h2 class="section-title">Technical <span class="gold-text">Skills</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming Languages -->
+                    <div class="skill-category-card">
+                        <div class="card-icon-header">
+                            <i class="fa-solid fa-code gold-text"></i>
+                            <h3>Programming</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Java</span>
+                                    <span>Intermediate</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-progress="75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skill-category-card">
+                        <div class="card-icon-header">
+                            <i class="fa-solid fa-desktop gold-text"></i>
+                            <h3>Frontend</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML5</span>
+                                    <span>Expert</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-progress="90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>CSS3</span>
+                                    <span>Advanced</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-progress="85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>JavaScript</span>
+                                    <span>Intermediate</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-progress="70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Database -->
+                    <div class="skill-category-card">
+                        <div class="card-icon-header">
+                            <i class="fa-solid fa-database gold-text"></i>
+                            <h3>Database</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>MySQL</span>
+                                    <span>Intermediate</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-progress="75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Frameworks -->
+                    <div class="skill-category-card">
+                        <div class="card-icon-header">
+                            <i class="fa-solid fa-screwdriver-wrench gold-text"></i>
+                            <h3>Tools & Platforms</h3>
+                        </div>
+                        <div class="tools-cloud">
+                            <span class="tool-badge">GitHub</span>
+                            <span class="tool-badge">VSCode</span>
+                            <span class="tool-badge">Figma</span>
+                            <span class="tool-badge">Hugging Face</span>
+                            <span class="tool-badge">Google Colab</span>
+                            <span class="tool-badge">Canva</span>
+                            <span class="tool-badge">Excel</span>
+                            <span class="tool-badge">Power BI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Portfolio</span>
+                    <h2 class="section-title">Featured <span class="gold-text">Projects</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-project="ai-academic">
+                        <div class="project-img-wrapper">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <button class="btn btn-outline btn-sm open-modal-btn">Learn More</button>
+                                </div>
+                            </div>
+                            <div class="project-accent-bar"></div>
+                            <div class="project-meta">
+                                <span class="project-category">Artificial Intelligence</span>
+                                <h3 class="project-title">AI Academic Assistant</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <p class="project-short-desc">
+                                An Agentic AI-powered academic assistant tool offering summarization, personalized QA, and LLM query parsing via Hugging Face and RAG pipelines.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Hugging Face</span>
+                                <span class="tag">RAG Chain</span>
+                                <span class="tag">LLM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card" data-project="medical-analysis">
+                        <div class="project-img-wrapper">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <button class="btn btn-outline btn-sm open-modal-btn">Learn More</button>
+                                </div>
+                            </div>
+                            <div class="project-accent-bar"></div>
+                            <div class="project-meta">
+                                <span class="project-category">Full-Stack AI</span>
+                                <h3 class="project-title">Medical Prescription Analysis</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <p class="project-short-desc">
+                                AI-integrated application mapping drug details to analyze dosage errors, missing elements, and flag critical drug interactions.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Full-Stack</span>
+                                <span class="tag">AI Integration</span>
+                                <span class="tag">Medical NLP</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card" data-project="trading-dashboard">
+                        <div class="project-img-wrapper">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <button class="btn btn-outline btn-sm open-modal-btn">Learn More</button>
+                                </div>
+                            </div>
+                            <div class="project-accent-bar"></div>
+                            <div class="project-meta">
+                                <span class="project-category">Data Analysis</span>
+                                <h3 class="project-title">Trading Export/Import Dashboard</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <p class="project-short-desc">
+                                Dynamic Power BI analytical dashboard showcasing trading operations performance, profit margins, and volume across global markets.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Power BI</span>
+                                <span class="tag">Power Query</span>
+                                <span class="tag">KPIs</span>
+                                <span class="tag">Data Viz</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Co-curricular Section -->
+        <section id="certifications" class="certifications-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Credentials & Activities</span>
+                    <h2 class="section-title">Certifications & <span class="gold-text">Achievements</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="cert-activities-grid">
+                    <!-- Certifications Block -->
+                    <div class="certs-wrapper">
+                        <h3 class="block-title"><i class="fa-solid fa-ribbon gold-text"></i> Professional Certifications</h3>
+                        <div class="certs-list">
+                            <div class="cert-card gold-border">
+                                <div class="cert-badge"><i class="fa-solid fa-award"></i></div>
+                                <div class="cert-details">
+                                    <h4>NASSCOM - Digital Engineering (GOLD)</h4>
+                                    <p class="cert-score">Score: 82%</p>
+                                </div>
+                            </div>
+                            <div class="cert-card">
+                                <div class="cert-badge"><i class="fa-solid fa-cloud"></i></div>
+                                <div class="cert-details">
+                                    <h4>AWS Cloud Practitioner</h4>
+                                    <p class="cert-issuer">Amazon Web Services</p>
+                                </div>
+                            </div>
+                            <div class="cert-card">
+                                <div class="cert-badge"><i class="fa-solid fa-brain"></i></div>
+                                <div class="cert-details">
+                                    <h4>Certified be10X for AI Tools Workshop</h4>
+                                    <p class="cert-issuer">be10X</p>
+                                </div>
+                            </div>
+                            <div class="cert-card">
+                                <div class="cert-badge"><i class="fa-solid fa-code-fork"></i></div>
+                                <div class="cert-details">
+                                    <h4>NxtWare OpenAI Buildthon Participant</h4>
+                                    <p class="cert-issuer">NxtWare</p>
+                                </div>
+                            </div>
+                            <div class="cert-card">
+                                <div class="cert-badge"><i class="fa-solid fa-star"></i></div>
+                                <div class="cert-details">
+                                    <h4>Agentblazer Champion</h4>
+                                    <p class="cert-issuer">Salesforce</p>
+                                </div>
+                            </div>
+                            <div class="cert-card">
+                                <div class="cert-badge"><i class="fa-solid fa-book-open"></i></div>
+                                <div class="cert-details">
+                                    <h4>NPTEL - Introduction to Industry 4.0 and IoT</h4>
+                                    <p class="cert-grade">Category: Elite</p>
+                                </div>
+                            </div>
+                            <div class="cert-card">
+                                <div class="cert-badge"><i class="fa-solid fa-user-gear"></i></div>
+                                <div class="cert-details">
+                                    <h4>NPTEL - Human Computer Interaction (English)</h4>
+                                    <p class="cert-grade">Category: Elite Silver</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Co-curricular Activities Block -->
+                    <div class="activities-wrapper">
+                        <h3 class="block-title"><i class="fa-solid fa-trophy gold-text"></i> Co-Curricular Engagement</h3>
+                        <div class="activities-list">
+                            <div class="activity-item">
+                                <div class="activity-bullet"></div>
+                                <div class="activity-content">
+                                    <h4>NXT Wave Buildathon</h4>
+                                    <p class="activity-desc">Actively took part in the coding hackathon hosted at AMET University, Chennai, collaborating with peers to construct web products.</p>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-bullet"></div>
+                                <div class="activity-content">
+                                    <h4>UI/UX Designing Competition</h4>
+                                    <p class="activity-desc">Participated in the design challenge organized by Karpagam College, creating high-fidelity interface wireframes and prototyping layouts.</p>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-bullet"></div>
+                                <div class="activity-content">
+                                    <h4>Blind Coding Competition</h4>
+                                    <p class="activity-desc">Tested advanced syntax memorization and precise compilation mapping in Karpagam College's blind coding challenge.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact <span class="gold-text">Me</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-cards">
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-info-text">
+                                <h3>Email Me</h3>
+                                <p><a href="mailto:sivakrishnan954@gmail.com">sivakrishnan954@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-info-text">
+                                <h3>Call Me</h3>
+                                <p><a href="tel:+917845415531">+91 7845415531</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-info-text">
+                                <h3>Location</h3>
+                                <p>Salem, Tamil Nadu, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Name</label>
+                                    <input type="text" id="name" required placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" required placeholder="john@example.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" required placeholder="Collab/Inquiry">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" required placeholder="Your message here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="formSubmitBtn">
+                                <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                            <div id="formFeedback" class="form-feedback"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>SIVAKRISHNAN<span class="gold-dot">.</span></h2>
+                    <p>Computer Science Engineer specializing in developing smart systems and data visualization.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sivakrishnan S. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/Sivakrishnan2006" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/sivakrish" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-box">
+            <button class="modal-close" id="modalCloseBtn" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body" id="modalContent">
+                <!-- Content gets injected dynamically by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
